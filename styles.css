@@ -1,0 +1,224 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body, html {
+    min-height: 100%;
+    font-family: 'Inter', sans-serif;
+    color: white;
+    background-color: #0f172a;
+}
+
+/* Background layout setup with scrolling permission */
+.login-page {
+    background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), 
+                url('assets/university.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 80px;
+    background: rgba(15, 23, 42, 0.4);
+    backdrop-filter: blur(10px);
+}
+
+/* Logo & Text Brand Layout */
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo-container {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid rgba(255, 255, 255, 0.25);
+}
+
+.nav-logo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.15); 
+}
+
+/* Main university title font stylings */
+.nav-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.nav-logo a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Navigation item link layout formatting */
+.nav-links { 
+    display: flex; 
+    list-style: none; 
+    gap: 25px; 
+    font-size: 0.95rem; 
+}
+
+.nav-links li a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links li a:hover {
+    color: #6366f1;
+}
+
+.nav-user { display: flex; align-items: center; gap: 15px; font-size: 0.95rem; }
+
+.hero {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.hero h1 { font-size: 3.5rem; margin-bottom: 5px; }
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 35px;
+    width: 400px;
+    margin-top: 15px;
+}
+
+/* Expanded card variant used for standalone sub-pages */
+.glass-card-large {
+    width: 650px;
+    text-align: left;
+}
+
+.glass-card-large h2 {
+    color: #818cf8;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.glass-card-large p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.glass-card-large ul {
+    list-style-position: inside;
+    margin-left: 5px;
+    font-size: 0.95rem;
+    line-height: 2;
+    opacity: 0.85;
+    margin-bottom: 20px;
+}
+
+.feedback-card { width: 500px; text-align: left; }
+
+label { display: block; font-size: 0.75rem; margin-bottom: 5px; opacity: 0.8; }
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: white;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 14px;
+    background: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.logout-btn {
+    text-decoration: none;
+    color: #ff4d4d;
+    border: 1px solid #ff4d4d;
+    padding: 6px 14px;
+    border-radius: 5px;
+}
+
+.info-section {
+    background: #0f172a;
+    padding: 40px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.info-left h2 { font-size: 1.5rem; margin-bottom: 15px; }
+.info-left ul { list-style: none; font-size: 0.85rem; line-height: 2; }
+.info-right p { font-size: 0.85rem; line-height: 1.6; opacity: 0.6; flex: 1; max-width: 600px; }
+
+/* Notification Banner Component Alert Boxes */
+.notification-banner {
+    background: rgba(99, 102, 241, 0.15);
+    border: 1px solid rgba(129, 140, 248, 0.3);
+    border-left: 5px solid #6366f1;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 25px;
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.notification-details h4 {
+    color: #818cf8;
+    font-size: 1rem;
+    margin-bottom: 4px;
+}
+
+.notification-details p {
+    font-size: 0.88rem;
+    opacity: 0.9;
+}
+
+.notification-badge-new {
+    background: #ef4444;
+    color: white;
+    font-size: 0.7rem;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-left: 8px;
+    display: inline-block;
+    vertical-align: middle;
+}
